@@ -1,0 +1,9 @@
+.env
+*.db
+logs/*.log
+logs/feedback.txt
+memory/user_data.json
+__pycache__/
+*.pyc
+*.pyo
+models/
